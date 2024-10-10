@@ -45,11 +45,11 @@ Total Distance 155
 Pay Limits: Alice 35, Bob none,
 budget: 20 6 20 20 20
 =============
-Alice is paid 35
-(  20 for crate C  15 for crate A  )
-Bob is paid 25
-(  20 for crate D  5 for crate A  )
-Total Distance 155
+Alice is paid 26
+(  6 for crate B  20 for crate C  )
+Bob is paid 40
+(  20 for crate A  20 for crate D  )
+Total Distance 158
 
 Pay Limits: Alice 35, Bob none, 
 budget: 20 20 20 20 20
@@ -76,6 +76,9 @@ There is a problem with enforcing the crate limit.  The plan is to preferentiall
 
 Currently the code is not stable, so it has not been pushed to this repository.
 
+# Status  0930 EST 10 Oct 2024
 
+Code is now stable.  
 
+Sub-optimal solution for budget `20 6 20 20 20`  For details see https://github.com/JamesBremner/so79058180/issues/1#issuecomment-2405149422
 
