@@ -18,7 +18,7 @@ PLe  pay limit for e
 
 CLe  crate limit for e
 
-# Constraints
+# constraints
 
 (sum over all c ) Pec < PLe
 
@@ -26,6 +26,6 @@ Iec = 0 if Pec = 0, 1 otherwise
 
 (sum over all c) Iec < CLe
 
-# Optimize
+# optimize
 
-Max: (sum over all e, c ) Pec * Fe * Ce
+Max: (sum over all e, c ) Pec * Fe
